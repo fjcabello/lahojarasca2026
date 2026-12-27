@@ -387,6 +387,51 @@ section {
   border: none;
 }
 
+/* ─── SECCIÓN: El grupo ──────────────────────────────── */
+#viajeros-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.viajero-card {
+  padding: 1.4rem 0.7rem 1rem;
+  text-align: center;
+}
+
+.viajero-avatar-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 0.8rem;
+  border: 3px solid var(--oro);
+  box-shadow: 0 4px 16px var(--sombra);
+}
+
+.viajero-inicial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--noche);
+  color: var(--oro-claro);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.viajero-card .badges {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.viajero-card .badge { border-radius: 12px; line-height: 1.5; }
+
+@media (min-width: 769px) {
+  #viajeros-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 /* ─── SECCIÓN: Rutas ─────────────────────────────────── */
 .rutas-grid { grid-template-columns: minmax(0, 1fr); }
 
