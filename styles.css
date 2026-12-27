@@ -387,6 +387,42 @@ section {
   border: none;
 }
 
+/* ─── SECCIÓN: Rutas ─────────────────────────────────── */
+.rutas-grid { grid-template-columns: minmax(0, 1fr); }
+
+@media (min-width: 900px) {
+  .rutas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* El perfil ocupa todo el ancho de la tarjeta */
+.perfil {
+  display: block;
+  width: calc(100% + 2.6rem);
+  height: auto;
+  margin: 0 -1.3rem 0.8rem;
+  padding: 0 0.4rem;
+}
+
+.perfil-vacio {
+  aspect-ratio: 640 / 250;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.3rem;
+  background: var(--crema);
+  text-align: center;
+}
+
+.card .en-coche { margin-top: 0.7rem; }
+
+.rutas-grid .card-link { margin-right: 1rem; }
+
+.creditos {
+  font-size: 0.78rem;
+  color: var(--texto-suave);
+  margin-top: 1.5rem;
+}
+
 /* ─── Collapsible ────────────────────────────────────── */
 details {
   margin-top: 0.8rem;
