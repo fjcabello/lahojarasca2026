@@ -14,4 +14,4 @@ Then open http://localhost:8000.
 
 ## Editing
 
-All content lives in `index.html`. Styles are in `styles.css`; `script.js` handles the countdown (its target dates are at the top), the fade-in effect and the packing checklist.
+All content lives in `index.html`; the group photos are in `img/`. Styles are in `styles.css`; `script.js` handles the countdown (its target dates are at the top), the fade-in effect and the packing checklist.
