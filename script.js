@@ -1,6 +1,6 @@
 /* ─── Cuenta atrás ─────────────────────────────────────── */
 // Fechas fijas en hora peninsular de invierno (+01:00)
-const LLEGADA     = Date.parse('2026-12-30T15:00:00+01:00');
+const LLEGADA     = Date.parse('2026-12-30T13:00:00+01:00');
 const NOCHEVIEJA  = Date.parse('2026-12-31T00:00:00+01:00');
 const CAMPANADAS  = Date.parse('2027-01-01T00:00:00+01:00');
 const SALIDA      = Date.parse('2027-01-03T12:00:00+01:00');
